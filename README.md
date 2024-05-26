@@ -1,4 +1,4 @@
-#C Compiler
+# C Compiler
 
 This is a compiler for a subset of C language implemented with a MIPS assembler. 
 It breaks down the input into tokens by using a scanner. 
