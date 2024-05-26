@@ -1,0 +1,6 @@
+int wain(int a, int b) {
+  int* useless = NULL;
+  useless = new int[1];
+  delete [] useless;
+  return b;
+}
